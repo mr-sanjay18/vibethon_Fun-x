@@ -1,0 +1,18 @@
+Offroad_Project/
+│
+├── train_segmentation.py
+├── test_segmentation.py
+│
+├── dataset/
+│   ├── train/
+│   │   ├── Color_Images/
+│   │   └── Segmentation/
+│   │
+│   ├── val/
+│   │   ├── Color_Images/
+│   │   └── Segmentation/
+│
+├── test/
+│   └── Color_Images/
+│
+└── models/
